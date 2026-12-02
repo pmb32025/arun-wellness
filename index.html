@@ -3189,7 +3189,7 @@ button,input{font-family:inherit}
       <button onClick="{{ pres.toggle }}" style="border:1px solid #1E3A66;cursor:pointer;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap;background:{{ pres.btnBg }};color:{{ pres.btnFg }}">{{ pres.btnLabel }}</button>
     </div>
   </div>
-  <nav style="display:flex;gap:4px;overflow-x:auto;padding:0 24px 10px;max-width:1320px;margin:0 auto">
+  <nav style="display:flex;flex-wrap:wrap;gap:4px;padding:0 24px 10px;max-width:1320px;margin:0 auto">
     <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="12">
       <button onClick="{{ t.go }}" style="flex:none;display:flex;align-items:center;gap:6px;border:1px solid {{ t.bd }};cursor:pointer;padding:7px 11px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap;background:{{ t.bg }};color:{{ t.fg }}">
         <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;opacity:0.7">{{ t.key }}</span>{{ t.label }}
@@ -3223,10 +3223,6 @@ button,input{font-family:inherit}
       </div>
     </div>
   </sc-if>
-  <div style="display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;padding:10px 16px;background:#EBEFF5;border:1px solid #D3DBE7;border-left:4px solid {{ lensColor }};border-radius:10px">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;color:#1E3A66;letter-spacing:0.06em">มุมมอง: {{ roleLabel }}</span>
-    <span style="font-size:14px;color:#17202C;text-wrap:pretty;flex:1 1 300px">{{ lensNote }}</span>
-  </div>
 
   <!-- OVERVIEW -->
   <sc-if value="{{ is.overview }}" hint-placeholder-val="{{ true }}">
