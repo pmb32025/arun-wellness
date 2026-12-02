@@ -4134,8 +4134,8 @@ button,input{font-family:inherit}
         <div style="font-size:15px;color:#5B6472;margin-bottom:8px">ลากแถบเลื่อนเพื่อลองใส่ผลทดสอบ แล้วดูผลตัดสินด้านขวาเปลี่ยน</div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));column-gap:24px"><sc-for list="{{ criteria }}" as="c" hint-placeholder-count="6">
           <div style="--i:{{ $index }};animation:arIn .45s ease-out both;animation-delay:calc(var(--i) * 0.25s);display:flex;flex-direction:column;gap:8px;padding:14px 0;border-top:1px solid #F0EEE7">
-            <div style="display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:baseline">
-              <span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:17px;font-weight:600">{{ c.label }}</span><sc-if value="{{ notPres }}"><span style="font-size:15px;color:#5B6472;line-height:1.5">{{ c.plain }}</span></sc-if><span style="font-size:16px;color:#5B6472;white-space:nowrap">ต้อง {{ c.target }} · ได้ <b style="color:#17202C">{{ c.ptsTxt }}</b></span></span>
+            <div style="display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:baseline">
+              <span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:17px;font-weight:600">{{ c.label }}</span><sc-if value="{{ notPres }}"><span style="font-size:15px;color:#5B6472;line-height:1.5">{{ c.plain }}</span></sc-if><span style="font-size:16px;color:#5B6472;white-space:normal">ต้อง {{ c.target }} · ได้ <b style="color:#17202C">{{ c.ptsTxt }}</b></span></span>
               <span style="font-family:'IBM Plex Mono',monospace;font-size:18px;font-weight:600">{{ c.display }}</span>
               <span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;padding:3px 8px;border-radius:4px;background:{{ c.bg }};color:#fff;min-width:64px;text-align:center">{{ c.status }}</span>
             </div>
