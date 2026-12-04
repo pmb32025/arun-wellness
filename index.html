@@ -1931,6 +1931,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Cormorant+Garamond:wght@600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>@keyframes kDay{0%,12%{opacity:0}28%,42%{opacity:.36}54%,100%{opacity:0}}@keyframes kNoon{0%,14%{opacity:0}30%,40%{opacity:1}52%,100%{opacity:0}}@keyframes kOrb{0%{transform:rotate(-96deg)}92%,100%{transform:rotate(96deg)}}@keyframes kSunV{0%{opacity:0}4%,52%{opacity:1}72%,100%{opacity:0}}@keyframes kMoonV{0%,52%{opacity:0}72%,90%{opacity:1}96%,100%{opacity:0}}@keyframes kDawn{0%{opacity:.26}15%{opacity:.08}32%{opacity:0}52%{opacity:.24}70%,92%{opacity:0}100%{opacity:.26}}@keyframes kNight{0%,52%{opacity:0}74%,92%{opacity:.45}100%{opacity:0}}@keyframes kH1{0%{opacity:0}4%,16%{opacity:.18}22%,100%{opacity:0}}@keyframes kH2{0%,30%{opacity:0}35%,50%{opacity:.18}56%,100%{opacity:0}}@keyframes kH3{0%,70%{opacity:0}75%,90%{opacity:.18}96%,100%{opacity:0}}@keyframes arIn{from{opacity:0;transform:translateY(14px)}}@keyframes arGrow{from{transform:scaleX(0)}}@keyframes arStamp{0%{opacity:0;transform:scale(1.6) rotate(-4deg)}70%{opacity:1;transform:scale(0.95)}100%{transform:none}}@keyframes arLit{from{background:#EEECE5;color:#B8B4A8;border-color:#EEECE5;transform:scale(0.8)}}@keyframes pbcell{0%{background:#C9C6BB}100%{background:var(--c)}}@keyframes pbflag{0%{opacity:0;transform:translate(-50%,6px)}100%{opacity:1;transform:translate(-50%,0)}}
+@media (max-width:640px){[data-m-hide]{display:none!important}header>div:first-child{padding:6px 12px!important;gap:8px!important;flex-wrap:nowrap!important}header>div:first-child>div:first-child{flex:1 1 auto!important}header>div:first-child>div:first-child>svg,header>div:first-child>div:first-child>div:last-child{display:none!important}[data-m-actions]{flex-wrap:nowrap!important;gap:6px!important}[data-m-actions] button{padding:5px 9px!important;font-size:12px!important}[data-m-nav]{flex-wrap:nowrap!important;overflow-x:auto;padding:0 12px 6px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch}[data-m-nav]::-webkit-scrollbar{display:none}}
 body{margin:0;background:#F5F4EF;color:#17202C;font-family:'IBM Plex Sans Thai',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:#1E3A66}a:hover{color:#B8862F}
 input[type=range]{accent-color:#1E3A66;width:100%;margin:0}
@@ -3179,22 +3180,22 @@ button,input{font-family:inherit}
       <svg viewBox="0 0 100 100" style="width:30px;height:30px;flex:none;overflow:visible"><g style="transform-box:view-box;transform-origin:50px 58px;animation:arunwig 3.2s ease-in-out infinite"><g style="transform-box:fill-box;transform-origin:center bottom;animation:arunray 4.5s ease-out infinite"><path d="M50 28 V18 M29 36 L22 29 M71 36 L78 29" stroke="#B8862F" stroke-width="5" stroke-linecap="round" fill="none"></path></g><g style="animation:arunbob 4.5s ease-out infinite"><path d="M30 58 A20 20 0 0 1 70 58" stroke="#B8862F" stroke-width="5" stroke-linecap="round" fill="none"></path></g></g><path d="M12 82 L50 56 L88 82" stroke="#B8862F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>
       <div style="background:#1E3A66;color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px;white-space:nowrap;flex:none">กลุ่มG5-จริงแท้</div>
       <div style="display:flex;flex-direction:column;min-width:0">
-        <div style="font-size:15px;font-weight:700;letter-spacing:-0.01em;display:flex;gap:8px;align-items:baseline;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="{{ companyName }} · พิสูจน์ด้วยหลักฐานก่อนลงทุน 5,000,000 ฿"><span style="color:#B8862F;letter-spacing:0.08em">ARUN</span><span style="overflow:hidden;text-overflow:ellipsis">Aroma Home Kit · Idea-to-Evidence</span></div>
+        <div style="font-size:15px;font-weight:700;letter-spacing:-0.01em;display:flex;gap:8px;align-items:baseline;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="{{ companyName }} · พิสูจน์ด้วยหลักฐานก่อนลงทุน 5,000,000 ฿"><span style="color:#B8862F;letter-spacing:0.08em">ARUN</span><span data-m-hide="1" style="overflow:hidden;text-overflow:ellipsis">Aroma Home Kit · Idea-to-Evidence</span></div>
       </div>
     </div>
-    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5B6472;letter-spacing:0.08em">มุมมอง</span>
-      <div style="display:flex;flex-wrap:wrap;gap:2px;background:#E9E7DF;padding:3px;border-radius:8px">
+    <div data-m-actions="1" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span data-m-hide="1" style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5B6472;letter-spacing:0.08em">มุมมอง</span>
+      <div data-m-hide="1" style="display:flex;flex-wrap:wrap;gap:2px;background:#E9E7DF;padding:3px;border-radius:8px">
         <sc-for list="{{ roles }}" as="r" hint-placeholder-count="4">
           <button onClick="{{ r.go }}" style="border:0;cursor:pointer;padding:6px 12px;border-radius:6px;font-size:13px;font-weight:600;white-space:nowrap;background:{{ r.bg }};color:{{ r.fg }}">{{ r.label }}</button>
         </sc-for>
       </div>
       <button onClick="{{ brief.open }}" style="border:1px solid #1E3A66;cursor:pointer;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap;background:#fff;color:#1E3A66">สรุป 1 หน้า</button>
       <button onClick="{{ stress.open }}" style="border:0;cursor:pointer;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap;background:#A23B2A;color:#fff">⚡ ทดสอบวิกฤต</button>
-      <button onClick="{{ pres.toggle }}" style="border:1px solid #1E3A66;cursor:pointer;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap;background:{{ pres.btnBg }};color:{{ pres.btnFg }}">{{ pres.btnLabel }}</button>
+      <button data-m-hide="1" onClick="{{ pres.toggle }}" style="border:1px solid #1E3A66;cursor:pointer;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap;background:{{ pres.btnBg }};color:{{ pres.btnFg }}">{{ pres.btnLabel }}</button>
     </div>
   </div>
-  <nav style="display:flex;flex-wrap:wrap;gap:3px;padding:0 24px 6px;max-width:1320px;margin:0 auto">
+  <nav data-m-nav="1" style="display:flex;flex-wrap:wrap;gap:3px;padding:0 24px 6px;max-width:1320px;margin:0 auto">
     <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="12">
       <button onClick="{{ t.go }}" style="flex:none;display:flex;align-items:center;gap:5px;border:1px solid {{ t.bd }};cursor:pointer;padding:4px 8px;border-radius:7px;font-size:12.5px;font-weight:600;white-space:nowrap;background:{{ t.bg }};color:{{ t.fg }}">
         {{ t.label }}
