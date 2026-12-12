@@ -4816,7 +4816,7 @@ class Component extends DCLogic {
     const As={...st.sim},Ae={...st.ev}; shk.forEach(k=>(st.mitigate?k.fix:k.hit)(As,Ae));
     const ca=this.calc(As), sa=this.score(ca,As,Ae), vdA=verdictOf(sa.total);
     const runOut=ca.months.find(m=>m.cash<-INVEST);
-    const head=!shk.length?{t:'เลือกวิกฤตอย่างน้อย 1 เรื่อง หรือกดสุ่ม',bg:'#5B6472'}:runOut?{t:'เงินลงทุน 5 ล้าน หมดในเดือนที่ '+runOut.m,bg:'#A23B2A'}:!ca.pay?{t:'ไม่ล้ม แต่ไม่คืนทุนภายใน 18 เดือน',bg:'#A86B12'}:{t:'แผนยังรอด · คืนทุนเดือนที่ '+ca.pay,bg:'#24603F'};
+    const head=!shk.length?{t:'เลือกวิกฤตอย่างน้อย 1 เรื่อง หรือกดสุ่ม',bg:'#5B6472'}:runOut?{t:'เงินลงทุน 5 ล้าน หมดในเดือนที่ '+runOut.m,bg:'#A23B2A'}:vdA.label==='NO-GO'?{t:'การเงินรอด แต่ Scorecard ตก NO-GO'+(ca.pay?' · คืนทุนเดือนที่ '+ca.pay:' · ไม่คืนทุนใน 18 เดือน'),bg:'#A23B2A'}:!ca.pay?{t:'ไม่ล้ม แต่ไม่คืนทุนภายใน 18 เดือน',bg:'#A86B12'}:vdA.label==='PIVOT'?{t:'ต้อง Pivot · คืนทุนเดือนที่ '+ca.pay,bg:'#A86B12'}:{t:'แผนยังรอด · คืนทุนเดือนที่ '+ca.pay,bg:'#24603F'};
     const srow=(label,b,a,f,hb)=>({label,before:f(b),after:f(a),c:Math.abs(a-b)<1e-6?'#5B6472':((a>b)===hb?'#24603F':'#A23B2A'),d:Math.abs(a-b)<1e-6?'—':(a>b?'▲':'▼')});
     const payF=v=>v>=99?'เกิน 18 เดือน':'เดือน '+v;
     const stress={on:st.stressOn,open:()=>this.setState({stressOn:true}),close:()=>this.setState({stressOn:false}),
