@@ -4671,7 +4671,7 @@ class Component extends DCLogic {
     const r0=this.hlRect();if(!r0)return;
     const y=r0.h>avail?r0.top-off:r0.top-off-Math.max(0,(avail-r0.h)*0.15);window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
     let ov=this._ov;if(!ov){ov=document.createElement('div');ov.setAttribute('data-spot','');ov.style.cssText='position:absolute;pointer-events:none;z-index:35;border-radius:16px;transition:box-shadow .35s, top .25s, left .25s, width .25s, height .25s;box-shadow:0 0 0 4px #B8862F, 0 0 0 100vmax rgba(45,30,20,0)';document.body.appendChild(ov);this._ov=ov;}
-    this.placeOv();requestAnimationFrame(()=>requestAnimationFrame(()=>{if(this._ov)this._ov.style.boxShadow='0 0 0 4px #B8862F, 0 0 0 100vmax rgba(242,238,229,0.94)';}));
+    this.placeOv();requestAnimationFrame(()=>requestAnimationFrame(()=>{if(this._ov)this._ov.style.boxShadow=(this._big?'0 0 0 0 transparent':'0 0 0 4px #B8862F')+', 0 0 0 100vmax rgba(242,238,229,0.94)';}));
     clearInterval(this._ovI);this._ovI=setInterval(()=>this.placeOv(),300);},180);}
   hlRect(){const tg=(this._hlT||[]).filter(x=>x.isConnected);if(!tg.length)return null;let t=1e9,l=1e9,r=-1e9,b=-1e9;tg.forEach(x=>{const q=x.getBoundingClientRect();t=Math.min(t,q.top);l=Math.min(l,q.left);r=Math.max(r,q.right);b=Math.max(b,q.bottom);});return {top:t+window.scrollY,left:l+window.scrollX,w:r-l,h:b-t};}
   placeOv(){const ov=this._ov;if(!ov)return;const q=this.hlRect();if(!q){this.clearHl();return;}const p=6;ov.style.top=(q.top-p)+'px';ov.style.left=(q.left-p)+'px';ov.style.width=(q.w+p*2)+'px';ov.style.height=(q.h+p*2)+'px';}
