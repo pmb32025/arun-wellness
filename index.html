@@ -4165,7 +4165,7 @@ button,input{font-family:inherit}
           <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:700;color:{{ pmb.sel.c }}">ทักษะ {{ pmb.sel.n }} · {{ pmb.sel.kind }}</span><span style="font-size:17px;font-weight:700;line-height:1.35">{{ pmb.sel.th }}</span><span style="font-size:12px;color:#5B6472">{{ pmb.sel.en }}</span></div>
           <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:12px;font-weight:700;color:#5B6472">แก้ปัญหาข้อ</span><span style="font-size:14px;line-height:1.55">{{ pmb.sel.prob }}</span></div>
           <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:12px;font-weight:700;color:#5B6472">ใช้อย่างไรในงานนี้</span><span style="font-size:14px;line-height:1.55">{{ pmb.sel.how }}</span></div>
-          <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:12px;font-weight:700;color:#5B6472">เห็นได้ที่</span><span style="font-size:14px;line-height:1.55">{{ pmb.sel.where }}</span></div>
+          <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:12px;font-weight:700;color:#5B6472">ไปดูหลักฐานได้ที่</span><span style="font-size:14px;line-height:1.55">{{ pmb.sel.where }}</span></div>
         </div>
       </sc-if>
     </div>
@@ -4564,8 +4564,8 @@ const PMBEN=['Mindset Matters','Purpose & Values','Strengths & Growth','Your Two
 const PMBUSE={
 21:['core','ข้อ 2 ผู้บริหารเห็นโอกาสและความเสี่ยงไม่ตรงกัน','วางมุมมองทุกฝ่าย ลูกค้า คู่แข่ง และเงินสดไว้บนจอเดียว แล้วไล่ทำไม 5 ครั้งหาสาเหตุจริง','แท็บวินิจฉัยปัญหา, ความเสี่ยง/โอกาส · จำลองการประชุม ฉาก 1'],
 22:['core','ข้อ 3 ไม่มีเกณฑ์ตัดสินใจว่าจะลงทุนต่อหรือไม่','แปลงคำสั่ง CEO เป็นตัวเลข 6 ข้อ คะแนนเต็ม 100 และปล่อยเงินเป็น 3 ด่าน','แท็บ Go/No-Go · จำลองการประชุม ฉาก 2'],
-23:['core','ข้อ 1 ทีมยึดความเชื่อ CEO มากกว่าฟังลูกค้า','ทดสอบรับจองล่วงหน้า 3 ราคา กับลูกค้า 4 กลุ่ม ด้วยงบ 5 แสน แทนการผลิต 5,000 ชุด','แท็บกลุ่มลูกค้า, สินค้าใน Kit · จำลองการประชุม ฉาก 3'],
-24:['core','ข้อ 3 และ 4','จำลอง 1,000 สถานการณ์และซ้อมวิกฤต เพื่อตัดสินใจได้แม้ข้อมูลไม่ครบ','ข้อมูลตลาด, ทดสอบวิกฤต · จำลองการประชุม ฉาก 4–5'],
+23:['core','ข้อ 1 ทีมยึดความเชื่อ CEO มากกว่าฟังลูกค้า','ทดสอบรับจองล่วงหน้า 3 ราคา กับลูกค้า 4 กลุ่ม ด้วยงบ 5 แสน แทนการผลิตเต็มล็อต','แท็บกลุ่มลูกค้า, สินค้าใน Kit · จำลองการประชุม ฉาก 3'],
+24:['core','ข้อ 3 ไม่มีเกณฑ์ตัดสินใจ · ข้อ 4 ทีมไม่กล้าค้าน CEO','ลองกรณีแย่ที่สุดและซ้อมรับวิกฤตไว้ก่อน เพื่อให้ตัดสินใจได้แม้ข้อมูลยังไม่ครบ','แท็บ ข้อมูลตลาด และปุ่ม ทดสอบวิกฤต · จำลองการประชุม ฉาก 4–5'],
 5:['sup','ข้อ 1 ไม่ฟังลูกค้า','สัมภาษณ์ลูกค้า 40 คน ฟังเหตุผลเบื้องหลังการซื้อ ไม่ใช่แค่ถามว่าชอบไหม','แผน 30 วัน สัปดาห์ที่ 1'],
 7:['sup','ข้อ 1 ยึดความเชื่อเดิม','CEO เปิดรับข้อมูลที่ขัดกับความเชื่อ และเพิ่มทางเลือก เช่น ลูกค้าองค์กร','จำลองการประชุม ฉาก 4'],
 8:['sup','ข้อ 2 มองไม่ตรงกัน','ตั้งเป้าหมายร่วมกันว่าทุกฝ่ายต้องการ "หลักฐาน" ก่อนลงทุน','จำลองการประชุม ฉาก 1'],
